@@ -61,6 +61,7 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body { background: var(--white); color: var(--black); font-family: var(--sans); font-weight: 300; -webkit-font-smoothing: antialiased; }
+    picture { display: contents; }
     img { display: block; width: 100%; height: 100%; object-fit: cover; }
     a { color: inherit; text-decoration: none; }
 
@@ -230,7 +231,7 @@
 <main>
 
   <section id="home">
-    <img id="hero-img" src="images/hero.jpg" alt="Wedding couple in golden light, Italy — Vow & Vision wedding photography">
+    <picture><source type="image/webp" srcset="images/opt/hero-640.webp 640w, images/opt/hero-960.webp 960w, images/opt/hero-1440.webp 1440w, images/opt/hero-1920.webp 1920w, images/opt/hero-2560.webp 2560w" sizes="max(100vw, 178vh)"><img id="hero-img" src="images/hero.jpg" alt="Wedding couple in golden light, Italy — Vow & Vision wedding photography" width="2560" height="1440" fetchpriority="high"></picture>
   </section>
 
   <div class="hero-tagline-container">
@@ -240,13 +241,13 @@
   <section class="fade-in">
     <div class="editorial-grid">
       <div class="left">
-        <img src="images/grid-left.jpg" alt="Bride portrait, editorial wedding photography Italy" style="object-position: 56% 50%;">
+        <picture><source type="image/webp" srcset="images/opt/grid-left-640.webp 640w, images/opt/grid-left-960.webp 960w, images/opt/grid-left-1401.webp 1401w" sizes="(max-width: 768px) 100vw, 34vw"><img src="images/grid-left.jpg" alt="Bride portrait, editorial wedding photography Italy" style="object-position: 56% 50%;" width="1401" height="1800" loading="lazy" decoding="async"></picture>
       </div>
       <div class="middle">
-        <img src="images/grid-right.jpg" alt="Wedding ceremony, Piedmont Italy">
+        <picture><source type="image/webp" srcset="images/opt/grid-right-640.webp 640w, images/opt/grid-right-960.webp 960w, images/opt/grid-right-1246.webp 1246w" sizes="(max-width: 768px) 100vw, 34vw"><img src="images/grid-right.jpg" alt="Wedding ceremony, Piedmont Italy" width="1246" height="1800" loading="lazy" decoding="async"></picture>
       </div>
       <div class="right">
-        <img src="images/grid-right2.jpg" alt="Wedding portrait, editorial photography Italy">
+        <picture><source type="image/webp" srcset="images/opt/grid-right2-640.webp 640w, images/opt/grid-right2-960.webp 960w, images/opt/grid-right2-1235.webp 1235w" sizes="(max-width: 768px) 100vw, 34vw"><img src="images/grid-right2.jpg" alt="Wedding portrait, editorial photography Italy" width="1235" height="1800" loading="lazy" decoding="async"></picture>
       </div>
     </div>
   </section>
@@ -258,7 +259,7 @@
   </section>
 
   <section class="full-width-image fade-in">
-    <img src="images/band.jpg" alt="Wedding reception in Italy — Vow & Vision photography">
+    <picture><source type="image/webp" srcset="images/opt/band-640.webp 640w, images/opt/band-960.webp 960w, images/opt/band-1440.webp 1440w, images/opt/band-1800.webp 1800w" sizes="max(100vw, 120vh)"><img src="images/band.jpg" alt="Wedding reception in Italy — Vow & Vision photography" width="1800" height="1200" loading="lazy" decoding="async"></picture>
   </section>
 
   <section class="fade-in">
@@ -288,7 +289,7 @@
 
     <div class="wg-full fade-in">
       <div class="wg-img" style="aspect-ratio: 16/9;">
-        <img src="images/w-01.jpg" alt="Sem and Valentina wedding at Castello Benso, Mercenasco — wedding photographer Piedmont Italy">
+        <picture><source type="image/webp" srcset="images/opt/w-01-640.webp 640w, images/opt/w-01-960.webp 960w, images/opt/w-01-1440.webp 1440w, images/opt/w-01-1735.webp 1735w" sizes="100vw"><img src="images/w-01.jpg" alt="Sem and Valentina wedding at Castello Benso, Mercenasco — wedding photographer Piedmont Italy" width="1735" height="1154" loading="lazy" decoding="async"></picture>
         <div class="wg-overlay"><span class="wg-filename">w-01.jpg</span></div>
       </div>
       <div class="wg-caption"><span class="wg-names">Sem & Valentina · Castello Benso · Mercenasco</span></div>
@@ -297,14 +298,14 @@
     <div class="wg-pair fade-in">
       <div class="wg-item">
         <div class="wg-img">
-          <img src="images/w-02.jpg" alt="Vito and Hannah wedding in Turin city centre — wedding photographer Turin Italy">
+          <picture><source type="image/webp" srcset="images/opt/w-02-640.webp 640w, images/opt/w-02-960.webp 960w, images/opt/w-02-1440.webp 1440w, images/opt/w-02-1759.webp 1759w" sizes="(max-width: 768px) 100vw, 50vw"><img src="images/w-02.jpg" alt="Vito and Hannah wedding in Turin city centre — wedding photographer Turin Italy" width="1759" height="1173" loading="lazy" decoding="async"></picture>
           <div class="wg-overlay"><span class="wg-filename">w-02.jpg</span></div>
         </div>
         <div class="wg-caption"><span class="wg-names">Vito & Hannah · Torino Centro · Torino</span></div>
       </div>
       <div class="wg-item">
         <div class="wg-img">
-          <img src="images/w-03.jpg" alt="Tom and Ilenia wedding at Hotel Villa Paradiso, Novara — wedding photographer Novara">
+          <picture><source type="image/webp" srcset="images/opt/w-03-640.webp 640w, images/opt/w-03-960.webp 960w, images/opt/w-03-1440.webp 1440w, images/opt/w-03-1920.webp 1920w, images/opt/w-03-2560.webp 2560w" sizes="(max-width: 768px) 120vw, 60vw"><img src="images/w-03.jpg" alt="Tom and Ilenia wedding at Hotel Villa Paradiso, Novara — wedding photographer Novara" width="4541" height="2554" loading="lazy" decoding="async"></picture>
           <div class="wg-overlay"><span class="wg-filename">w-03.jpg</span></div>
         </div>
         <div class="wg-caption"><span class="wg-names">Tom & Ilenia · Hotel Villa Paradiso · Novara</span></div>
@@ -314,14 +315,14 @@
     <div class="wg-pair fade-in">
       <div class="wg-item">
         <div class="wg-img">
-          <img src="images/w-04.jpg" alt="Craig and Jessica wedding at Chiesa dell'Ascensione, Como — wedding photographer Lake Como">
+          <picture><source type="image/webp" srcset="images/opt/w-04-640.webp 640w, images/opt/w-04-960.webp 960w, images/opt/w-04-1440.webp 1440w, images/opt/w-04-1800.webp 1800w" sizes="(max-width: 768px) 100vw, 50vw"><img src="images/w-04.jpg" alt="Craig and Jessica wedding at Chiesa dell'Ascensione, Como — wedding photographer Lake Como" width="1800" height="1207" loading="lazy" decoding="async"></picture>
           <div class="wg-overlay"><span class="wg-filename">w-04.jpg</span></div>
         </div>
         <div class="wg-caption"><span class="wg-names">Craig & Jessica · Chiesa dell'Ascensione · Como</span></div>
       </div>
       <div class="wg-item">
         <div class="wg-img">
-          <img src="images/w-05.jpg" alt="Tom and Ilenia wedding at Jardin à Vivre, Novara — editorial wedding photography Italy">
+          <picture><source type="image/webp" srcset="images/opt/w-05-640.webp 640w, images/opt/w-05-960.webp 960w, images/opt/w-05-1440.webp 1440w, images/opt/w-05-1800.webp 1800w" sizes="(max-width: 768px) 100vw, 50vw"><img src="images/w-05.jpg" alt="Tom and Ilenia wedding at Jardin à Vivre, Novara — editorial wedding photography Italy" width="1800" height="1198" loading="lazy" decoding="async"></picture>
           <div class="wg-overlay"><span class="wg-filename">w-05.jpg</span></div>
         </div>
         <div class="wg-caption"><span class="wg-names">Tom & Ilenia · Jardin à Vivre · Novara</span></div>
@@ -330,7 +331,7 @@
 
     <div class="wg-full fade-in">
       <div class="wg-img" style="aspect-ratio: 16/9;">
-        <img src="images/w-06.jpg" alt="Craig and Jessica wedding at Lago di Como — wedding photographer Lake Como Italy">
+        <picture><source type="image/webp" srcset="images/opt/w-06-640.webp 640w, images/opt/w-06-960.webp 960w, images/opt/w-06-1440.webp 1440w, images/opt/w-06-1602.webp 1602w" sizes="100vw"><img src="images/w-06.jpg" alt="Craig and Jessica wedding at Lago di Como — wedding photographer Lake Como Italy" width="1602" height="1067" loading="lazy" decoding="async"></picture>
         <div class="wg-overlay"><span class="wg-filename">w-06.jpg</span></div>
       </div>
       <div class="wg-caption"><span class="wg-names">Craig & Jessica · Lago di Como · Como</span></div>
@@ -339,21 +340,21 @@
     <div class="wg-trio fade-in">
       <div class="wg-item">
         <div class="wg-img">
-          <img src="images/w-07.jpg" alt="Tom and Ilenia wedding at Jardin à Vivre, Novara — wedding photography Piedmont">
+          <picture><source type="image/webp" srcset="images/opt/w-07-640.webp 640w, images/opt/w-07-960.webp 960w, images/opt/w-07-1440.webp 1440w, images/opt/w-07-1800.webp 1800w" sizes="(max-width: 768px) 106vw, 36vw"><img src="images/w-07.jpg" alt="Tom and Ilenia wedding at Jardin à Vivre, Novara — wedding photography Piedmont" width="1800" height="1137" loading="lazy" decoding="async"></picture>
           <div class="wg-overlay"><span class="wg-filename">w-07.jpg</span></div>
         </div>
         <div class="wg-caption"><span class="wg-names">Tom & Ilenia · Jardin à Vivre · Novara</span></div>
       </div>
       <div class="wg-item">
         <div class="wg-img">
-          <img src="images/w-08.jpg" alt="Sem and Valentina wedding at Castello Benso, Mercenasco — editorial wedding photography Piedmont">
+          <picture><source type="image/webp" srcset="images/opt/w-08-640.webp 640w, images/opt/w-08-960.webp 960w, images/opt/w-08-1440.webp 1440w, images/opt/w-08-1800.webp 1800w" sizes="(max-width: 768px) 100vw, 34vw"><img src="images/w-08.jpg" alt="Sem and Valentina wedding at Castello Benso, Mercenasco — editorial wedding photography Piedmont" width="1800" height="1200" loading="lazy" decoding="async"></picture>
           <div class="wg-overlay"><span class="wg-filename">w-08.jpg</span></div>
         </div>
         <div class="wg-caption"><span class="wg-names">Sem & Valentina · Castello Benso · Mercenasco</span></div>
       </div>
       <div class="wg-item">
         <div class="wg-img">
-          <img src="images/w-09.jpg" alt="Sem and Valentina wedding at Castello Benso, Mercenasco — wedding photography Italy">
+          <picture><source type="image/webp" srcset="images/opt/w-09-640.webp 640w, images/opt/w-09-960.webp 960w, images/opt/w-09-1440.webp 1440w, images/opt/w-09-1800.webp 1800w" sizes="(max-width: 768px) 100vw, 34vw"><img src="images/w-09.jpg" alt="Sem and Valentina wedding at Castello Benso, Mercenasco — wedding photography Italy" width="1800" height="1200" loading="lazy" decoding="async"></picture>
           <div class="wg-overlay"><span class="wg-filename">w-09.jpg</span></div>
         </div>
         <div class="wg-caption"><span class="wg-names">Sem & Valentina · Castello Benso · Mercenasco</span></div>
@@ -363,14 +364,14 @@
     <div class="wg-pair fade-in">
       <div class="wg-item">
         <div class="wg-img">
-          <img src="images/w-12.jpg" alt="Tom and Ilenia wedding at Hotel Villa Paradiso, Novara — wedding photography Piedmont Italy" style="object-position: 49% 100%;">
+          <picture><source type="image/webp" srcset="images/opt/w-12-640.webp 640w, images/opt/w-12-960.webp 960w, images/opt/w-12-1440.webp 1440w, images/opt/w-12-1800.webp 1800w" sizes="(max-width: 768px) 100vw, 50vw"><img src="images/w-12.jpg" alt="Tom and Ilenia wedding at Hotel Villa Paradiso, Novara — wedding photography Piedmont Italy" style="object-position: 49% 100%;" width="1800" height="1282" loading="lazy" decoding="async"></picture>
           <div class="wg-overlay"><span class="wg-filename">w-12.jpg</span></div>
         </div>
         <div class="wg-caption"><span class="wg-names">Tom & Ilenia · Hotel Villa Paradiso · Novara</span></div>
       </div>
       <div class="wg-item">
         <div class="wg-img">
-          <img src="images/w-13.jpg" alt="Vito and Hannah wedding in Turin — editorial wedding photographer Turin Italy">
+          <picture><source type="image/webp" srcset="images/opt/w-13-640.webp 640w, images/opt/w-13-960.webp 960w, images/opt/w-13-1440.webp 1440w, images/opt/w-13-1800.webp 1800w" sizes="(max-width: 768px) 100vw, 50vw"><img src="images/w-13.jpg" alt="Vito and Hannah wedding in Turin — editorial wedding photographer Turin Italy" width="1800" height="1200" loading="lazy" decoding="async"></picture>
           <div class="wg-overlay"><span class="wg-filename">w-13.jpg</span></div>
         </div>
         <div class="wg-caption"><span class="wg-names">Vito & Hannah · Torino Centro · Torino</span></div>
@@ -379,7 +380,7 @@
 
     <div class="wg-full fade-in">
       <div class="wg-img" style="aspect-ratio: 3/2;">
-        <img src="images/w-14.jpg" alt="Tom and Ilenia wedding at Jardin à Vivre, Novara — wedding photographer Italy">
+        <picture><source type="image/webp" srcset="images/opt/w-14-640.webp 640w, images/opt/w-14-960.webp 960w, images/opt/w-14-1440.webp 1440w, images/opt/w-14-1800.webp 1800w" sizes="100vw"><img src="images/w-14.jpg" alt="Tom and Ilenia wedding at Jardin à Vivre, Novara — wedding photographer Italy" width="1800" height="1198" loading="lazy" decoding="async"></picture>
         <div class="wg-overlay"><span class="wg-filename">w-14.jpg</span></div>
       </div>
       <div class="wg-caption"><span class="wg-names">Tom & Ilenia · Jardin à Vivre · Novara</span></div>
@@ -398,7 +399,7 @@
           <p data-content="about.p4">The result is a body of work that holds.</p>
         </div>
         <div class="about-image">
-          <img src="images/about.jpg" alt="Ricco and Kaceli, wedding photographers based in Turin, Piedmont Italy" style="object-position: 67% 50%;">
+          <picture><source type="image/webp" srcset="images/opt/about-640.webp 640w, images/opt/about-960.webp 960w, images/opt/about-1440.webp 1440w, images/opt/about-1800.webp 1800w" sizes="(max-width: 768px) 100vw, 74vw"><img src="images/about.jpg" alt="Ricco and Kaceli, wedding photographers based in Turin, Piedmont Italy" style="object-position: 67% 50%;" width="1800" height="1201" loading="lazy" decoding="async"></picture>
         </div>
       </div>
       <div class="about-footer-label fade-in" data-content="about.footerLabel">Based in Turin · Available internationally</div>
@@ -502,7 +503,7 @@
     document.querySelectorAll('.wg-img').forEach(el => {
       const img = el.querySelector('img');
       const caption = el.closest('.wg-item, .wg-full')?.querySelector('.wg-names')?.textContent || '';
-      images.push({ src: img.src, caption });
+      images.push({ src: img.closest('picture').querySelector('source').srcset.split(',').pop().trim().split(' ')[0], caption });
     });
   }
   function openLightbox(index) { buildImageList(); current = index; showImage(); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
