@@ -1,45 +1,34 @@
 {
   "hero": {
-    "headline": "Destination wedding photography in Italy",
-    "subline": "For couples travelling to Italy to marry, by Ricco & Kaceli, based in Turin.",
-    "button": "Check your date"
+    "headline": "You're coming to Italy to get married. We'd love to be there.",
+    "subline": "We're Ricco & Kaceli, wedding photographers in Turin.",
+    "button": "Tell us your date"
   },
-  "pullQuote": "We document the day as it unfolds — without interference, without performance.",
+  "pullQuote": "We don't stage your day or interrupt it. We're there for it, with you, as it happens.",
   "intro": {
-    "title": "Travelling to Italy to marry",
-    "work": {
-      "heading": "Where we work",
-      "text": "We are based in Turin and photograph weddings on Lake Como, in Piedmont and across Italy.",
-      "link": "See weddings →"
-    },
-    "approach": {
-      "heading": "After the day",
-      "text": "A first selection within 24 hours. The full gallery within seven days, online, so family in any country can see it.",
-      "link": "How it works →"
-    },
-    "book": {
-      "heading": "From abroad",
-      "text": "Tell us your date and where you are travelling from. Write by email or WhatsApp, whichever is easier.",
-      "link": "Get in touch →"
-    }
+    "title": "Planning from far away?",
+    "text": "Tell us your date and the place you have in mind, even if nothing is fixed yet. We'll talk it all through before the wedding. Your first photos arrive within 24 hours, and the rest within a week, ready to share with everyone back home.",
+    "contactLink": "Write to us →",
+    "workLink": "See our weddings →"
   },
   "about": {
-    "p1": "Vow & Vision is the work of Ricco & Kaceli.",
-    "p2": "We photograph weddings across Italy and Europe with a single focus: the image. Not the timeline, not the checklist — the moment of it.",
-    "p3": "Our approach is quiet and present. We move without interruption, read atmosphere before it forms, and work in existing light wherever possible.",
-    "p4": "The result is a body of work that holds.",
-    "footerLabel": "Based in Turin  ·  Available internationally"
+    "p1": "Hi, we're Ricco & Kaceli. Vow & Vision is the two of us.",
+    "p2": "We photograph weddings across Italy and Europe. What we care about is how the day felt, not ticking photos off a list.",
+    "p3": "On the day we stay close but out of the way. You won't be asked to stop and pose every five minutes, and we use natural light wherever we can.",
+    "p4": "So you can enjoy your wedding, and still have all of it to look back on.",
+    "footerLabel": "Based in Turin · Happy to travel"
   },
   "experience": {
-    "intro": "Working with us is unhurried. We plan carefully, arrive early, and disappear into the day.",
-    "preview": "A selection of images within 24 hours of the wedding.",
-    "delivery": "Full edited gallery delivered within seven days.",
-    "shortNotice": "Availability for bookings with less than 30 days notice.",
-    "closing": "Every booking includes a pre-wedding consultation, print-ready files, and a private online gallery."
+    "intro": "We like to take our time with you. We plan it together, arrive early, and then let you get on with your day.",
+    "preview": "You'll have your first photos within 24 hours of the wedding.",
+    "delivery": "Your full edited gallery is ready within seven days.",
+    "shortNotice": "Getting married in less than 30 days? Ask us anyway, we may still be free.",
+    "closing": "Every booking includes a chat before the wedding, files ready to print, and a private online gallery to share."
   },
   "contact": {
-    "intro": "Planning a wedding in Italy from abroad? Tell us what you know so far. A rough date and a region are enough to start.",
+    "intro": "We'd love to hear about your wedding. Tell us what you know so far. A rough date and a place are enough to start, and it's fine if the rest isn't decided.",
     "email": "hello@vowandvision.com",
     "instagram": "@vowandvisionitaly"
-  }
+  },
+  "workIntro": "A few of the couples we've photographed, on Lake Como, in Turin and around Piedmont."
 }

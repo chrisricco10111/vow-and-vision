@@ -90,7 +90,7 @@
     #home { position: relative; width: 100%; height: 100vh; height: 100svh; overflow: hidden; }
     #home::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(20,20,20,0.78) 0%, rgba(20,20,20,0.45) 32%, rgba(20,20,20,0) 62%); pointer-events: none; }
     .hero-copy { position: absolute; left: 0; right: 0; bottom: 64px; z-index: 1; padding: 0 var(--margin); color: var(--white); }
-    .hero-copy h1 { font-family: var(--serif); font-weight: 300; font-size: 68px; line-height: 1.08; letter-spacing: -0.01em; max-width: 760px; }
+    .hero-copy h1 { font-family: var(--serif); font-weight: 300; font-size: 60px; line-height: 1.1; letter-spacing: -0.01em; max-width: 720px; }
     .hero-copy p { font-family: var(--sans); font-size: 17px; line-height: 1.6; margin-top: 18px; max-width: 480px; }
     .hero-cta { display: inline-block; margin-top: 30px; padding: 18px 40px; background: var(--white); color: var(--black); font-family: var(--sans); font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; transition: opacity 0.3s ease; }
     .hero-cta:hover { opacity: 0.8; }
@@ -114,17 +114,18 @@
     .full-width-image img { transition: transform 0.6s ease; }
     .full-width-image:hover img { transform: scale(1.01); }
 
-    .intro-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); padding-top: 100px; padding-bottom: 120px; }
-    .abroad-title { font-family: var(--serif); font-weight: 300; font-size: 48px; line-height: 1.15; padding-top: 100px; }
-    .abroad-title + .intro-grid { padding-top: 48px; }
-    .intro-col h4 { font-family: var(--sans); font-weight: 300; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--grey); margin-bottom: 16px; }
-    .intro-col p { font-family: var(--serif); font-size: 20px; line-height: 1.6; margin-bottom: 20px; }
+    .abroad { max-width: 860px; padding-top: 110px; padding-bottom: 120px; text-align: center; }
+    .abroad h2 { font-family: var(--serif); font-weight: 300; font-size: 48px; line-height: 1.15; }
+    .abroad p { font-family: var(--serif); font-size: 24px; line-height: 1.6; margin: 28px 0 36px; }
+    .abroad-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 40px; }
     .subtle-link { font-family: var(--sans); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; transition: opacity 0.3s ease; }
     .subtle-link:hover { opacity: 0.45; }
 
     .page-title { font-family: var(--serif); font-weight: 300; font-size: 84px; letter-spacing: -0.01em; line-height: 1; margin-top: 120px; margin-bottom: 80px; }
 
     #work { padding-bottom: 120px; }
+    #work .page-title { margin-bottom: 32px; }
+    .work-intro { margin-bottom: 64px; }
     .wg-full, .wg-pair, .wg-asymm, .wg-trio { padding: 0 var(--margin); margin-bottom: 48px; }
     .wg-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
     .wg-trio { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
@@ -187,7 +188,7 @@
       :root { --margin: 24px; --gap: 20px; }
       nav { padding: 24px var(--margin); }
       .hero-copy { bottom: 40px; }
-      .hero-copy h1 { font-size: 42px; }
+      .hero-copy h1 { font-size: 38px; }
       .hero-copy p { font-size: 16px; margin-top: 14px; max-width: 300px; }
       .hero-cta { margin-top: 24px; padding: 16px 30px; }
       .nav-links { display: none; }
@@ -195,9 +196,9 @@
       .editorial-grid { grid-template-columns: 1fr; padding-top: 48px; padding-bottom: 48px; }
       .editorial-grid .right { margin-top: 0; }
       .pull-quote { font-size: 24px; padding: 60px var(--margin); }
-      .intro-grid { grid-template-columns: 1fr; padding-top: 60px; padding-bottom: 60px; }
-      .abroad-title { font-size: 34px; padding-top: 64px; }
-      .abroad-title + .intro-grid { padding-top: 32px; gap: 48px; }
+      .abroad { padding-top: 72px; padding-bottom: 72px; }
+      .abroad h2 { font-size: 36px; }
+      .abroad p { font-size: 21px; margin: 20px 0 28px; }
       .page-title { font-size: 44px; margin-top: 80px; margin-bottom: 48px; }
       .about-layout { grid-template-columns: 1fr; }
       .about-image { aspect-ratio: 16/9; }
@@ -244,9 +245,9 @@
   <section id="home">
     <picture><source type="image/webp" srcset="images/opt/hero-640.webp 640w, images/opt/hero-960.webp 960w, images/opt/hero-1440.webp 1440w, images/opt/hero-1920.webp 1920w, images/opt/hero-2560.webp 2560w" sizes="max(100vw, 178vh)"><img id="hero-img" src="images/hero.jpg" alt="Wedding couple in golden light, Italy — Vow & Vision wedding photography" width="2560" height="1440" fetchpriority="high"></picture>
     <div class="hero-copy">
-      <h1 data-content="hero.headline">Destination wedding photography in Italy</h1>
-      <p data-content="hero.subline">For couples travelling to Italy to marry, by Ricco & Kaceli, based in Turin.</p>
-      <a href="#contact" class="hero-cta" data-content="hero.button">Check your date</a>
+      <h1 data-content="hero.headline">You're coming to Italy to get married. We'd love to be there.</h1>
+      <p data-content="hero.subline">We're Ricco & Kaceli, wedding photographers in Turin.</p>
+      <a href="#contact" class="hero-cta" data-content="hero.button">Tell us your date</a>
     </div>
   </section>
 
@@ -265,9 +266,7 @@
   </section>
 
   <section class="fade-in">
-    <div class="pull-quote" data-content="pullQuote">
-      We document the day as it unfolds — without interference, without performance.
-    </div>
+    <div class="pull-quote" data-content="pullQuote">We don't stage your day or interrupt it. We're there for it, with you, as it happens.</div>
   </section>
 
   <section class="full-width-image fade-in">
@@ -275,22 +274,12 @@
   </section>
 
   <section class="fade-in">
-    <h2 class="container abroad-title" data-content="intro.title">Travelling to Italy to marry</h2>
-    <div class="container intro-grid">
-      <div class="intro-col">
-        <h4 data-content="intro.work.heading">Where we work</h4>
-        <p data-content="intro.work.text">We are based in Turin and photograph weddings on Lake Como, in Piedmont and across Italy.</p>
-        <a href="#work" class="subtle-link" data-content="intro.work.link">See weddings →</a>
-      </div>
-      <div class="intro-col">
-        <h4 data-content="intro.approach.heading">After the day</h4>
-        <p data-content="intro.approach.text">A first selection within 24 hours. The full gallery within seven days, online, so family in any country can see it.</p>
-        <a href="#experience" class="subtle-link" data-content="intro.approach.link">How it works →</a>
-      </div>
-      <div class="intro-col">
-        <h4 data-content="intro.book.heading">From abroad</h4>
-        <p data-content="intro.book.text">Tell us your date and where you are travelling from. Write by email or WhatsApp, whichever is easier.</p>
-        <a href="#contact" class="subtle-link" data-content="intro.book.link">Get in touch →</a>
+    <div class="container abroad">
+      <h2 data-content="intro.title">Planning from far away?</h2>
+      <p data-content="intro.text">Tell us your date and the place you have in mind, even if nothing is fixed yet. We'll talk it all through before the wedding. Your first photos arrive within 24 hours, and the rest within a week, ready to share with everyone back home.</p>
+      <div class="abroad-links">
+        <a href="#contact" class="subtle-link" data-content="intro.contactLink">Write to us →</a>
+        <a href="#work" class="subtle-link" data-content="intro.workLink">See our weddings →</a>
       </div>
     </div>
   </section>
@@ -298,6 +287,7 @@
   <section id="work">
     <div class="container">
       <h2 class="page-title fade-in">Work</h2>
+      <p class="exp-intro work-intro fade-in" data-content="workIntro">A few of the couples we've photographed, on Lake Como, in Turin and around Piedmont.</p>
     </div>
 
     <div class="wg-full fade-in">
@@ -406,42 +396,38 @@
       <h2 class="page-title fade-in">About</h2>
       <div class="about-layout fade-in">
         <div class="about-text">
-          <p data-content="about.p1">Vow & Vision is the work of Ricco & Kaceli.</p>
-          <p data-content="about.p2">We photograph weddings across Italy and Europe with a single focus: the image. Not the timeline, not the checklist — the moment of it.</p>
-          <p data-content="about.p3">Our approach is quiet and present. We move without interruption, read atmosphere before it forms, and work in existing light wherever possible.</p>
-          <p data-content="about.p4">The result is a body of work that holds.</p>
+          <p data-content="about.p1">Hi, we're Ricco & Kaceli. Vow & Vision is the two of us.</p>
+          <p data-content="about.p2">We photograph weddings across Italy and Europe. What we care about is how the day felt, not ticking photos off a list.</p>
+          <p data-content="about.p3">On the day we stay close but out of the way. You won't be asked to stop and pose every five minutes, and we use natural light wherever we can.</p>
+          <p data-content="about.p4">So you can enjoy your wedding, and still have all of it to look back on.</p>
         </div>
         <div class="about-image">
           <picture><source type="image/webp" srcset="images/opt/about-640.webp 640w, images/opt/about-960.webp 960w, images/opt/about-1440.webp 1440w, images/opt/about-1800.webp 1800w" sizes="(max-width: 768px) 100vw, 74vw"><img src="images/about.jpg" alt="Ricco and Kaceli, wedding photographers based in Turin, Piedmont Italy" style="object-position: 67% 50%;" width="1800" height="1201" loading="lazy" decoding="async"></picture>
         </div>
       </div>
-      <div class="about-footer-label fade-in" data-content="about.footerLabel">Based in Turin · Available internationally</div>
+      <div class="about-footer-label fade-in" data-content="about.footerLabel">Based in Turin · Happy to travel</div>
     </div>
   </section>
 
   <section id="experience">
     <div class="container">
       <h2 class="page-title fade-in">Experience</h2>
-      <div class="exp-intro fade-in" data-content="experience.intro">
-        Working with us is unhurried. We plan carefully, arrive early, and disappear into the day.
-      </div>
+      <div class="exp-intro fade-in" data-content="experience.intro">We like to take our time with you. We plan it together, arrive early, and then let you get on with your day.</div>
       <div class="exp-grid fade-in">
         <div class="exp-col">
           <h4>24h Preview</h4>
-          <p data-content="experience.preview">A selection of images within 24 hours of the wedding.</p>
+          <p data-content="experience.preview">You'll have your first photos within 24 hours of the wedding.</p>
         </div>
         <div class="exp-col">
           <h4>7-Day Delivery</h4>
-          <p data-content="experience.delivery">Full edited gallery delivered within seven days.</p>
+          <p data-content="experience.delivery">Your full edited gallery is ready within seven days.</p>
         </div>
         <div class="exp-col">
           <h4>Short Notice</h4>
-          <p data-content="experience.shortNotice">Availability for bookings with less than 30 days notice.</p>
+          <p data-content="experience.shortNotice">Getting married in less than 30 days? Ask us anyway, we may still be free.</p>
         </div>
       </div>
-      <div class="exp-hairline fade-in" data-content="experience.closing">
-        Every booking includes a pre-wedding consultation, print-ready files, and a private online gallery.
-      </div>
+      <div class="exp-hairline fade-in" data-content="experience.closing">Every booking includes a chat before the wedding, files ready to print, and a private online gallery to share.</div>
     </div>
   </section>
 
@@ -450,9 +436,7 @@
       <h2 class="page-title fade-in">Contact</h2>
       <div class="contact-layout fade-in">
         <div class="contact-left">
-          <div class="contact-intro" data-content="contact.intro">
-            Planning a wedding in Italy from abroad? Tell us what you know so far. A rough date and a region are enough to start.
-          </div>
+          <div class="contact-intro" data-content="contact.intro">We'd love to hear about your wedding. Tell us what you know so far. A rough date and a place are enough to start, and it's fine if the rest isn't decided.</div>
           <div class="contact-details">
             <p><a href="mailto:photo@vow-and-vision.com" style="color: inherit; text-decoration: none;">photo@vow-and-vision.com</a></p>
             <p>WhatsApp: <a href="https://wa.me/393917601297" target="_blank" rel="noopener">+39 391 760 1297</a></p>
@@ -468,8 +452,8 @@
             <input type="text" name="wedding-date" id="wedding-date" placeholder="Wedding date, if you have one" autocomplete="off" readonly>
             <input type="text" name="venue" placeholder="Venue or region in Italy">
             <input type="text" name="travelling-from" placeholder="Where are you travelling from?">
-            <textarea name="message" placeholder="Tell us about your wedding"></textarea>
-            <button type="submit">Send enquiry</button>
+            <textarea name="message" placeholder="Tell us about the two of you and your plans"></textarea>
+            <button type="submit">Send it to us</button>
           </form>
         </div>
       </div>
