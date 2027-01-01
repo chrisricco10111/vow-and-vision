@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="alternate" hreflang="en" href="https://www.vow-and-vision.com">
   <link rel="alternate" hreflang="it" href="https://www.vowandvision.it">
-  <title>Vow & Vision — Wedding Photographer Italy & Europe | Turin</title>
-  <meta name="description" content="Vow & Vision is the work of Ricco & Kaceli. Editorial wedding photography across Italy and Europe. Based in Turin. 24h preview, full gallery within 7 days.">
+  <title>Vow & Vision — Destination Wedding Photographer in Italy</title>
+  <meta name="description" content="Destination wedding photography all over Italy by Ricco & Kaceli. Based in Turin. 24h preview, full gallery within 7 days.">
   <meta name="keywords" content="wedding photographer Italy, wedding photographer Turin, editorial wedding photography, wedding photographer Europe, wedding photographer Piedmont, wedding photographer Lake Como, Ricco Kaceli">
   <meta property="og:title" content="Vow & Vision — Wedding Photographer Italy & Europe">
   <meta property="og:description" content="Editorial wedding photography across Italy and Europe by Ricco & Kaceli. Based in Turin, Piedmont.">
@@ -87,8 +87,16 @@
     .fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.7s cubic-bezier(0.25,0.1,0.25,1), transform 0.7s cubic-bezier(0.25,0.1,0.25,1); }
     .fade-in.visible { opacity: 1; transform: translateY(0); }
 
-    #home { width: 100%; height: 100vh; overflow: hidden; }
+    #home { position: relative; width: 100%; height: 100vh; overflow: hidden; }
     #home img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0%; }
+
+    #home::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 40%; background: linear-gradient(to top, rgba(20,20,20,0.7), rgba(20,20,20,0)); pointer-events: none; }
+    .hero-line { position: absolute; left: 0; bottom: 56px; z-index: 1; padding: 0 var(--margin); max-width: 1100px; text-wrap: balance; font-family: var(--serif); font-weight: 300; font-size: 40px; line-height: 1.25; color: var(--white); }
+
+    .abroad { max-width: 860px; padding-top: 110px; text-align: center; }
+    .abroad h2 { font-family: var(--serif); font-weight: 300; font-size: 44px; line-height: 1.15; }
+    .abroad p { font-family: var(--serif); font-size: 22px; line-height: 1.6; margin: 24px 0 32px; text-wrap: pretty; }
+    .abroad-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 40px; }
 
     .hero-tagline-container { padding: 32px var(--margin) 0; }
     .tagline { font-family: var(--sans); font-size: 13px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--grey); }
@@ -181,6 +189,10 @@
     @media (max-width: 768px) {
       :root { --margin: 24px; --gap: 20px; }
       nav { padding: 24px var(--margin); }
+      .hero-line { font-size: 30px; bottom: 96px; padding-right: 72px; }
+      .abroad { padding-top: 64px; }
+      .abroad h2 { font-size: 34px; }
+      .abroad p { font-size: 20px; }
       .nav-links { display: none; }
       .mobile-menu-btn { display: block; }
       .editorial-grid { grid-template-columns: 1fr; padding-top: 48px; padding-bottom: 48px; }
@@ -232,6 +244,7 @@
 
   <section id="home">
     <picture><source type="image/webp" srcset="images/opt/hero-640.webp 640w, images/opt/hero-960.webp 960w, images/opt/hero-1440.webp 1440w, images/opt/hero-1920.webp 1920w, images/opt/hero-2560.webp 2560w" sizes="max(100vw, 178vh)"><img id="hero-img" src="images/hero.jpg" alt="Wedding couple in golden light, Italy — Vow & Vision wedding photography" width="2560" height="1440" fetchpriority="high"></picture>
+    <p class="hero-line">Destination weddings in Italy</p>
   </section>
 
   <div class="hero-tagline-container">
@@ -260,6 +273,17 @@
 
   <section class="full-width-image fade-in">
     <picture><source type="image/webp" srcset="images/opt/band-640.webp 640w, images/opt/band-960.webp 960w, images/opt/band-1440.webp 1440w, images/opt/band-1800.webp 1800w" sizes="max(100vw, 120vh)"><img src="images/band.jpg" alt="Wedding reception in Italy — Vow & Vision photography" width="1800" height="1200" loading="lazy" decoding="async"></picture>
+  </section>
+
+  <section class="fade-in">
+    <div class="container abroad">
+      <h2>Planning from far away?</h2>
+      <p>We are based in Turin, and photograph weddings all over Italy. The first images reach you within 24 hours, the full gallery within seven days. Write to us from wherever you are.</p>
+      <div class="abroad-links">
+        <a href="mailto:photo@vow-and-vision.com" class="subtle-link">Email →</a>
+        <a href="https://wa.me/393917601297" target="_blank" rel="noopener" class="subtle-link">WhatsApp →</a>
+      </div>
+    </div>
   </section>
 
   <section class="fade-in">
@@ -453,6 +477,7 @@
             <input type="email" name="email" placeholder="Email address">
             <input type="text" name="wedding-date" id="wedding-date" placeholder="Wedding date & time" autocomplete="off" readonly>
             <input type="text" name="venue" placeholder="Venue / Location">
+            <input type="text" name="travelling-from" placeholder="Where are you travelling from?">
             <textarea name="message" placeholder="Tell us about your wedding"></textarea>
             <button type="submit">Send enquiry</button>
           </form>
