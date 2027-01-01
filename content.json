@@ -1,22 +1,25 @@
 {
   "hero": {
-    "tagline": "by Ricco & Kaceli"
+    "headline": "Destination wedding photography in Italy",
+    "subline": "For couples travelling to Italy to marry, by Ricco & Kaceli, based in Turin.",
+    "button": "Check your date"
   },
   "pullQuote": "We document the day as it unfolds — without interference, without performance.",
   "intro": {
+    "title": "Travelling to Italy to marry",
     "work": {
-      "heading": "Work",
-      "text": "A selection of recent sessions across Italy and Europe.",
-      "link": "View work →"
+      "heading": "Where we work",
+      "text": "We are based in Turin and photograph weddings on Lake Como, in Piedmont and across Italy.",
+      "link": "See weddings →"
     },
     "approach": {
-      "heading": "Approach",
-      "text": "Quiet, present, and entirely without interference.",
-      "link": "Our approach →"
+      "heading": "After the day",
+      "text": "A first selection within 24 hours. The full gallery within seven days, online, so family in any country can see it.",
+      "link": "How it works →"
     },
     "book": {
-      "heading": "Book",
-      "text": "A limited number of commissions each year.",
+      "heading": "From abroad",
+      "text": "Tell us your date and where you are travelling from. Write by email or WhatsApp, whichever is easier.",
       "link": "Get in touch →"
     }
   },
@@ -35,7 +38,7 @@
     "closing": "Every booking includes a pre-wedding consultation, print-ready files, and a private online gallery."
   },
   "contact": {
-    "intro": "We take on a limited number of weddings each year. If you are considering us, we would like to hear from you.",
+    "intro": "Planning a wedding in Italy from abroad? Tell us what you know so far. A rough date and a region are enough to start.",
     "email": "hello@vowandvision.com",
     "instagram": "@vowandvisionitaly"
   }

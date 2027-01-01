@@ -17,7 +17,9 @@ collections:
             name: "hero"
             widget: "object"
             fields:
-              - { label: "Tagline", name: "tagline", widget: "string", default: "by Ricco & Kaceli" }
+              - { label: "Headline", name: "headline", widget: "string", default: "Destination wedding photography in Italy" }
+              - { label: "Line under headline", name: "subline", widget: "string", default: "For couples travelling to Italy to marry, by Ricco & Kaceli, based in Turin." }
+              - { label: "Button", name: "button", widget: "string", default: "Check your date" }
 
           - label: "Pull Quote"
             name: "pullQuote"
@@ -28,6 +30,7 @@ collections:
             name: "intro"
             widget: "object"
             fields:
+              - { label: "Section Title", name: "title", widget: "string", default: "Travelling to Italy to marry" }
               - label: "Work Column"
                 name: "work"
                 widget: "object"
